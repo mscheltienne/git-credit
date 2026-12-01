@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mscheltienne/git-credit/main/assets/logo-dark.svg">
+    <img alt="git-credit" src="https://raw.githubusercontent.com/mscheltienne/git-credit/main/assets/logo-light.svg" width="420">
+  </picture>
+</p>
+
 # git-credit
 
 [![CI](https://github.com/mscheltienne/git-credit/actions/workflows/ci.yaml/badge.svg?branch=main)](https://github.com/mscheltienne/git-credit/actions/workflows/ci.yaml)
